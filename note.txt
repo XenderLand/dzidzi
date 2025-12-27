@@ -1,0 +1,6 @@
+database name : dzidzi
+u can easily import it on xampps
+
+may need internet access to display some icons which are bootstrap ion-icons
+
+and sorry was not able to complete it.
